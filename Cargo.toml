@@ -1,9 +1,29 @@
 [package]
 name = "video-to-gif-converter"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 authors = ["Huthaifa Taya"]
 description = "A beautiful video to GIF converter with modern UI"
-repository = "https://github.com/your-repo/video-to-gif-converter"
+repository = "https://github.com/HuthaifaAzmiTaya/video-to-gif-converter.git"
 
 [dependencies]
+eframe = "0.27.2"
+egui_extras = "0.27.2"
+ffmpeg-next = "6.0.0"
+image = "0.25.0"
+gif = "0.13.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+thiserror = "1.0"
+chrono = "0.4"
+dirs = "5.0"
+dialog = "0.11.0"
+notify-rust = "4.10.0"
+tokio = { version = "1.0", features = ["full"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
