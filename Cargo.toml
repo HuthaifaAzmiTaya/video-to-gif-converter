@@ -1,0 +1,9 @@
+[package]
+name = "video-to-gif-converter"
+version = "0.1.0"
+edition = "2024"
+authors = ["Huthaifa Taya"]
+description = "A beautiful video to GIF converter with modern UI"
+repository = "https://github.com/your-repo/video-to-gif-converter"
+
+[dependencies]
